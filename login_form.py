@@ -4,9 +4,9 @@ from tkinter import messagebox   # for displaying message box for valid or inval
 window= tkinter.Tk()
 window.title("Login form")
 window.geometry('340x440')
-window.configure(bg='#333333')    # for editing the window frame
+window.configure(bg='#121212')    # for editing the window frame
 
-frame=tkinter.Frame(bg='#333333')
+frame=tkinter.Frame(bg='#121212')
 #Creating widgets
 
 def login():
@@ -17,12 +17,12 @@ def login():
     else:
         messagebox.showinfo(title="Error",message="Invalid Login Credentials")
 
-login_label= tkinter.Label(frame, text="Login",bg='#333333',fg='#FF3399',font=("Arial", 20))
-username_label =tkinter.Label(frame, text="Username",bg='#333333',fg="white",font=("Arial", 16))  #font=(font_style,font_size)
-username_entry= tkinter.Entry(frame,font=("Arial", 16))
-password_entry= tkinter. Entry (frame, show="*",font=("Arial", 16))
-password_label =tkinter.Label(frame, text="Password",bg='#333333',fg="white",font=("Arial", 16))
-login_button = tkinter.Button(frame, text="Login",bg='#FF3399',fg="#FFFFFF",font=("Arial", 16),command=login)
+login_label= tkinter.Label(frame, text="Login",bg='#121212',fg='#BB86FC',font=("Arial", 20))
+username_label =tkinter.Label(frame, text="Username",bg='#121212',fg="#E0E0E0",font=("Arial", 16))  #font=(font_style,font_size)
+username_entry= tkinter.Entry(frame,font=("Arial", 16),bg="#1F1F1F",fg="white",insertbackground="white")
+password_entry= tkinter. Entry (frame, show="*",font=("Arial", 16),bg="#1F1F1F",fg="white",insertbackground="white")
+password_label =tkinter.Label(frame, text="Password",bg='#121212',fg="#E0E0E0",font=("Arial", 16))
+login_button = tkinter.Button(frame, text="Login",bg='#BB86FC',fg="#121212",font=("Arial", 16),command=login,activebackground="#9A67EA")
 
 # Placing widgets on the screen
 
